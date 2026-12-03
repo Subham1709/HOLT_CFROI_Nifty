@@ -1,0 +1,21 @@
+security_id,nse_symbol,yahoo_ticker,isin,company_name,sector,fiscal_year_end_month,expected_currency,active_from
+S001,RELIANCE,RELIANCE.NS,INE002A01018,Reliance Industries Ltd,Energy & Conglomerate,3,INR,
+S002,TCS,TCS.NS,INE467B01029,Tata Consultancy Services Ltd,IT Services,3,INR,
+S003,INFY,INFY.NS,INE009A01021,Infosys Ltd,IT Services,3,INR,
+S004,HCLTECH,HCLTECH.NS,INE860A01027,HCL Technologies Ltd,IT Services,3,INR,
+S005,WIPRO,WIPRO.NS,INE075A01022,Wipro Ltd,IT Services,3,INR,
+S006,HINDUNILVR,HINDUNILVR.NS,INE030A01027,Hindustan Unilever Ltd,Consumer Staples,3,INR,
+S007,ITC,ITC.NS,INE154A01025,ITC Ltd,Consumer Staples,3,INR,
+S008,NESTLEIND,NESTLEIND.NS,INE239A01024,Nestle India Ltd,Consumer Staples,3,INR,2024-01-05
+S009,ASIANPAINT,ASIANPAINT.NS,INE021A01026,Asian Paints Ltd,Materials,3,INR,
+S010,TITAN,TITAN.NS,INE280A01028,Titan Company Ltd,Consumer Discretionary,3,INR,
+S011,LT,LT.NS,INE018A01030,Larsen & Toubro Ltd,Industrials,3,INR,
+S012,MARUTI,MARUTI.NS,INE585B01010,Maruti Suzuki India Ltd,Autos,3,INR,
+S013,M&M,M&M.NS,INE101A01026,Mahindra & Mahindra Ltd,Autos,3,INR,
+S014,BAJAJ-AUTO,BAJAJ-AUTO.NS,INE917I01010,Bajaj Auto Ltd,Autos,3,INR,
+S015,SUNPHARMA,SUNPHARMA.NS,INE044A01036,Sun Pharmaceutical Industries Ltd,Healthcare,3,INR,
+S016,BHARTIARTL,BHARTIARTL.NS,INE397D01024,Bharti Airtel Ltd,Telecom,3,INR,
+S017,ULTRACEMCO,ULTRACEMCO.NS,INE481G01011,UltraTech Cement Ltd,Materials,3,INR,
+S018,TATASTEEL,TATASTEEL.NS,INE081A01020,Tata Steel Ltd,Materials,3,INR,2022-07-28
+S019,NTPC,NTPC.NS,INE733E01010,NTPC Ltd,Utilities,3,INR,
+S020,POWERGRID,POWERGRID.NS,INE752E01010,Power Grid Corporation of India Ltd,Utilities,3,INR,

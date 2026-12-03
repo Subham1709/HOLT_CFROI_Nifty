@@ -1,0 +1,22 @@
+severity,check,ticker,fiscal_year_end,detail
+LOW,gross_ppe_jump,ASIANPAINT,2024-03-31,"gross PPE changed +31.9% (acquisition, merger or reclassification?)"
+LOW,gross_ppe_jump,BAJAJ-AUTO,2026-03-31,"gross PPE changed +67.6% (acquisition, merger or reclassification?)"
+MEDIUM,tax_rate_outlier,BHARTIARTL,2025-03-31,tax rate 2.4% outside 10%-35%; model will use the 25.17% statutory rate instead
+MEDIUM,currency_mismatch,INFY,2023-03-31,"reported in USD, master expects INR: CFROI is fine (a ratio), EV/GI is skipped (needs FX)"
+MEDIUM,currency_mismatch,INFY,2024-03-31,"reported in USD, master expects INR: CFROI is fine (a ratio), EV/GI is skipped (needs FX)"
+MEDIUM,currency_mismatch,INFY,2025-03-31,"reported in USD, master expects INR: CFROI is fine (a ratio), EV/GI is skipped (needs FX)"
+MEDIUM,currency_mismatch,INFY,2026-03-31,"reported in USD, master expects INR: CFROI is fine (a ratio), EV/GI is skipped (needs FX)"
+MEDIUM,share_count_jump,M&M,2024-03-31,shares changed -10.4% vs previous year
+MEDIUM,share_count_jump,M&M,2025-03-31,shares changed +7.6% vs previous year
+HIGH,empty_stub_row,MARUTI,2022-03-31,row has almost no data (vendor placeholder)
+MEDIUM,fiscal_year_end_mismatch,NESTLEIND,2021-12-31,"year ends in month 12, master says 3"
+MEDIUM,fiscal_year_end_mismatch,NESTLEIND,2022-12-31,"year ends in month 12, master says 3"
+HIGH,period_not_12_months,NESTLEIND,2025-03-31,821 days since the previous year-end: this period's flows cover more than 12 months (or a year is missing)
+LOW,gross_ppe_jump,NESTLEIND,2025-03-31,"gross PPE changed +69.0% (acquisition, merger or reclassification?)"
+HIGH,missing_fields,NESTLEIND,2026-03-31,"missing ['TotalAssets', 'CurrentLiabilities', 'TotalDebt', 'OrdinarySharesNumber']"
+MEDIUM,tax_rate_outlier,NTPC,2026-03-31,tax rate 40.0% outside 10%-35%; model will use the 25.17% statutory rate instead
+MEDIUM,tax_rate_outlier,POWERGRID,2026-03-31,tax rate 40.0% outside 10%-35%; model will use the 25.17% statutory rate instead
+MEDIUM,tax_rate_outlier,SUNPHARMA,2023-03-31,tax rate 9.0% outside 10%-35%; model will use the 25.17% statutory rate instead
+HIGH,empty_stub_row,TITAN,2022-03-31,row has almost no data (vendor placeholder)
+LOW,gross_ppe_jump,TITAN,2026-03-31,"gross PPE changed +30.5% (acquisition, merger or reclassification?)"
+LOW,gross_ppe_jump,ULTRACEMCO,2025-03-31,"gross PPE changed +38.1% (acquisition, merger or reclassification?)"
